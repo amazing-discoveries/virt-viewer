@@ -340,6 +340,16 @@ virt_viewer_session_vnc_open_uri(VirtViewerSession* session,
 }
 
 
+#if VNC_CHECK_VERSION(1, 6, 0)
+/* Must match what the callback below can cope with */
+static const int supported_credtypes[] = {
+    VNC_CONNECTION_CREDENTIAL_USERNAME,
+    VNC_CONNECTION_CREDENTIAL_PASSWORD,
+    VNC_CONNECTION_CREDENTIAL_CLIENTNAME,
+    VNC_CONNECTION_CREDENTIAL_CA_CERT_DATA,
+};
+#endif
+
 static void
 virt_viewer_session_vnc_auth_credential(GtkWidget *src G_GNUC_UNUSED,
                                         GValueArray *credList,
@@ -500,6 +510,11 @@ virt_viewer_session_vnc_close(VirtViewerSession* session)
 
     g_signal_connect_object(self->vnc, "vnc-auth-credential",
                             G_CALLBACK(virt_viewer_session_vnc_auth_credential), session, 0);
+#if VNC_CHECK_VERSION(1, 6, 0)
+    vnc_display_set_credential_types(self->vnc,
+                                     supported_credtypes,
+                                     G_N_ELEMENTS(supported_credtypes));
+#endif
 
 #ifdef HAVE_VNC_POWER_CONTROL
     g_signal_connect(self->vnc, "vnc-power-control-initialized",
