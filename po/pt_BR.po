@@ -10,13 +10,14 @@
 # Frederico Henrique Gonçalves Lima <fred@fredericolima.com.br>, 2016
 # Henrique Montemor Junqueira <hickijunqueira@hotmail.com>, 2018
 # Rafael Fontenelle <rafaelff@gnome.org>, 2026.
+# Weblate <noreply-mt-weblate@weblate.org>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: virt-viewer 9.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-02-13 15:19+0100\n"
-"PO-Revision-Date: 2026-06-23 18:47+0000\n"
-"Last-Translator: Rafael Fontenelle <rafaelff@gnome.org>\n"
+"PO-Revision-Date: 2026-07-23 11:17+0000\n"
+"Last-Translator: Weblate <noreply-mt-weblate@weblate.org>\n"
 "Language-Team: Portuguese (Brazil) <https://translate.fedoraproject.org/"
 "projects/virt-viewer/virt-viewer/pt_BR/>\n"
 "Language: pt_BR\n"
@@ -24,7 +25,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 2026.6.1\n"
+"X-Generator: Weblate 2026.7.1\n"
 
 #, c-format
 msgid ""
@@ -428,7 +429,7 @@ msgstr ""
 "comando disponíveis\n"
 
 msgid "Save screenshot"
-msgstr ""
+msgstr "Salvar captura de tela"
 
 msgid "Screenshot.png"
 msgstr "CapturaDeTela.png"
