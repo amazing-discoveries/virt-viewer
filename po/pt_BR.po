@@ -9,21 +9,22 @@
 # Daniel Lara <danniel@fedoraproject.org>, 2016
 # Frederico Henrique Gonçalves Lima <fred@fredericolima.com.br>, 2016
 # Henrique Montemor Junqueira <hickijunqueira@hotmail.com>, 2018
+# Rafael Fontenelle <rafaelff@gnome.org>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: virt-viewer 9.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-02-13 15:19+0100\n"
-"PO-Revision-Date: 2018-04-02 12:44+0000\n"
-"Last-Translator: Henrique Montemor Junqueira <hickijunqueira@hotmail.com>\n"
-"Language-Team: Portuguese (Brazil) (http://www.transifex.com/projects/p/virt-"
-"viewer/language/pt_BR/)\n"
+"PO-Revision-Date: 2026-06-23 18:47+0000\n"
+"Last-Translator: Rafael Fontenelle <rafaelff@gnome.org>\n"
+"Language-Team: Portuguese (Brazil) <https://translate.fedoraproject.org/"
+"projects/virt-viewer/virt-viewer/pt_BR/>\n"
 "Language: pt_BR\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Zanata 4.6.2\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Weblate 2026.6.1\n"
 
 #, c-format
 msgid ""
@@ -40,6 +41,9 @@ msgid ""
 "No ID|UUID|DOMAIN-NAME was specified for '%s'\n"
 "\n"
 msgstr ""
+"\n"
+"Nenhum ID|UUID|DOMAIN-NAME foi especificado para '%s'\n"
+"\n"
 
 #, c-format
 msgid ""
@@ -47,14 +51,17 @@ msgid ""
 "Usage: %s [OPTIONS] [ID|UUID|DOMAIN-NAME]\n"
 "\n"
 msgstr ""
+"\n"
+"Uso: %s [OPÇÕES] [ID|UUID|NOME-DE-DOMÍNIO]\n"
+"\n"
 
 #. translators:
 #. * This is "<ungrab accelerator> <subtitle> - <appname>"
 #. * Such as: "(Press Ctrl+Alt to release pointer) BigCorpTycoon MOTD - Virt Viewer"
 #.
-#, c-format
+#, c-format, fuzzy
 msgid "%s %s - %s"
-msgstr ""
+msgstr "%s %s - %s"
 
 #. translators:
 #. * This is "<ungrab accelerator> - <appname>"
@@ -66,7 +73,7 @@ msgstr ""
 #.
 #, c-format
 msgid "%s - %s"
-msgstr ""
+msgstr "%s - %s"
 
 #, c-format
 msgid "%s version %s"
@@ -80,7 +87,7 @@ msgid "<b>Loading...</b>"
 msgstr "<b>Carregando...<b>"
 
 msgid "<never|always>"
-msgstr ""
+msgstr "<never|always>"
 
 msgid "<never|on-disconnect>"
 msgstr "<never|on-disconnect>"
@@ -97,7 +104,7 @@ msgstr "Acesso remoto computadores"
 
 #, c-format
 msgid "Address is too long for UNIX socket_path: %s"
-msgstr ""
+msgstr "Endereço é grande demais para socket_path UNIX: %s"
 
 #, c-format
 msgid "At least %s version %s is required to setup this connection"
@@ -124,9 +131,10 @@ msgid ""
 "<b>%s</b>\n"
 "\n"
 msgstr ""
-"Autenticação necessária para a conexão de %s com:\n"
+"Authentication is required for the %s connection to:\n"
 "\n"
 "<b>%s</b>\n"
+"\n"
 
 #, c-format
 msgid "Authentication is required for the %s connection:\n"
@@ -139,7 +147,7 @@ msgid "Authentication was cancelled"
 msgstr "Autenticação cancelada"
 
 msgid "Automatically resize remote framebuffer"
-msgstr ""
+msgstr "Redimensiona automaticamente o framebuffer remoto"
 
 msgid "Available virtual machines"
 msgstr "Máquinas virtuais disponíveis"
@@ -175,7 +183,7 @@ msgid "Choose a virtual machine"
 msgstr "Escolha uma máquina virtual"
 
 msgid "Connect to SSH failed."
-msgstr ""
+msgstr "Conexão SSH falhou."
 
 msgid "Connect to channel unsupported."
 msgstr "A conexão com o canal não é suportada."
@@ -188,7 +196,7 @@ msgstr "Conectado ao servidor de gráfico"
 
 #, c-format
 msgid "Connecting to UNIX socket failed: %s"
-msgstr ""
+msgstr "A conexão ao socket UNIX falhou: %s"
 
 msgid "Connecting to graphic server"
 msgstr "Conectando ao servidor de gráfico"
@@ -200,33 +208,35 @@ msgid "Connection details"
 msgstr "Detalhes da conexão"
 
 msgid "Console support is compiled out!"
-msgstr ""
+msgstr "O suporte a console foi removido na compilação!"
 
 msgid ""
 "Copyright (C) 2007-2012 Daniel P. Berrange\n"
 "Copyright (C) 2007-2020 Red Hat, Inc."
 msgstr ""
+"Copyright (C) 2007-2012 Daniel P. Berrange\n"
+"Copyright (C) 2007-2020 Red Hat, Inc."
 
 msgid "Couldn't open oVirt session: "
 msgstr "não foi possível abrir a sessão do oVirt:"
 
 #, c-format
 msgid "Creating UNIX socket failed: %s"
-msgstr ""
+msgstr "A criação do socket UNIX falhou: %s"
 
 #, c-format
 msgid "Current: %s"
-msgstr ""
+msgstr "Atual: %s"
 
 msgid "Cursor display mode: 'local' or 'auto'"
-msgstr ""
+msgstr "Modo de visualização do cursor: \"local\" ou \"auto\""
 
 msgid "Customise hotkeys"
 msgstr "Personalize teclas de atalho "
 
 msgctxt "shortcut window"
 msgid "Devices"
-msgstr ""
+msgstr "Dispositivos"
 
 msgid "Direct connection with no automatic tunnels"
 msgstr "Conexão direta com os túneis automáticos"
@@ -282,7 +292,7 @@ msgstr "Por exemplo, spice://foo.example.org:5900"
 
 msgctxt "shortcut window"
 msgid "Fullscreen"
-msgstr ""
+msgstr "Tela cheia"
 
 msgid "GUID:"
 msgstr "GUID:"
