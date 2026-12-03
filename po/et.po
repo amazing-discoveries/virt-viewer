@@ -9,7 +9,8 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-02-13 15:19+0100\n"
 "PO-Revision-Date: 2026-10-29 15:18+0000\n"
-"Last-Translator: Weblate <noreply-mt-weblate@weblate.org>\n"
+"Last-Translator: Priit Jõerüüt "
+"<jrtkbfdr@users.noreply.translate.fedoraproject.org>\n"
 "Language-Team: Estonian <https://translate.fedoraproject.org/projects/virt-"
 "viewer/virt-viewer/et/>\n"
 "Language: et\n"
@@ -48,6 +49,9 @@ msgid ""
 "Usage: %s [OPTIONS] [ID|UUID|DOMAIN-NAME]\n"
 "\n"
 msgstr ""
+"\n"
+"Kasutus: %s [OPTIONS] [ID|UUID|DOMAIN-NAME]\n"
+"\n"
 
 #. translators:
 #. * This is "<ungrab accelerator> <subtitle> - <appname>"
@@ -56,7 +60,7 @@ msgstr ""
 #: src/virt-viewer-window.c:1332
 #, c-format
 msgid "%s %s - %s"
-msgstr ""
+msgstr "%s %s - %s"
 
 #. translators:
 #. * This is "<ungrab accelerator> - <appname>"
@@ -69,7 +73,7 @@ msgstr ""
 #: src/virt-viewer-window.c:1341 src/virt-viewer-window.c:1350
 #, c-format
 msgid "%s - %s"
-msgstr ""
+msgstr "%s - %s"
 
 #: src/virt-viewer-app.c:2590
 #, c-format
@@ -79,41 +83,41 @@ msgstr "%s versioon %s"
 #: src/virt-viewer-window.c:1324
 #, c-format
 msgid "(Press %s to release pointer)"
-msgstr "Osutusseadme vabastamiseks vajuta „%s“."
+msgstr "(Osutusseadme vabastamiseks vajuta „%s“)"
 
 #: src/remote-viewer-iso-list-dialog.c:220
 msgid "<b>Loading...</b>"
-msgstr ""
+msgstr "<b>Laadin...</b>"
 
 #: src/virt-viewer-app.c:3570
 msgid "<never|always>"
-msgstr ""
+msgstr "<never|always>"
 
 #: src/virt-viewer-app.c:3578
 msgid "<never|on-disconnect>"
-msgstr ""
+msgstr "<never|on-disconnect>"
 
 #: src/resources/ui/virt-viewer-about.ui:19
 msgid "A remote desktop client built with GTK-VNC, SPICE-GTK and libvirt"
-msgstr ""
+msgstr "Kaugtöölaua klient, mis toetab GTK-VNC, SPICE-GTK ja libvirt liidestusi"
 
 #: src/resources/ui/virt-viewer-about.ui:8
 msgid "About Virt-Viewer"
-msgstr ""
+msgstr "Rakenduse teave: Virt-Viewer"
 
 #: data/org.virt-manager.virt-viewer.desktop.in:4
 msgid "Access remote desktops"
-msgstr ""
+msgstr "Ligipääs kaugtöölaudadele"
 
 #: src/virt-viewer-app.c:890
 #, c-format
 msgid "Address is too long for UNIX socket_path: %s"
-msgstr ""
+msgstr "Aadress on UNIX-i socket_path'i jaoks liiga pikk: %s"
 
 #: src/virt-viewer-file.c:946
 #, c-format
 msgid "At least %s version %s is required to setup this connection"
-msgstr ""
+msgstr "Selle ühendamise seadistamiseks on vajalik vähemalt %s version %s"
 
 #: src/virt-viewer-file.c:938
 #, c-format
@@ -121,10 +125,12 @@ msgid ""
 "At least %s version %s is required to setup this connection, see %s for "
 "details"
 msgstr ""
+"Selle ühendamise seadistamiseks on vajalik vähemalt %s version %s, "
+"lisateavet vaata siit - %s"
 
 #: src/virt-viewer.c:135
 msgid "Attach to the local display using libvirt"
-msgstr ""
+msgstr "Seosta libvirti abil kohalik ekraaniga"
 
 #: src/virt-viewer.c:1046
 msgid "Authentication failed."
@@ -138,6 +144,10 @@ msgid ""
 "<b>%s</b>\n"
 "\n"
 msgstr ""
+"„%s“ ühendus eeldab järgneva toimingu jaoks autentimist:\n"
+"\n"
+"<b>%s</b>\n"
+"\n"
 
 #: src/virt-viewer-auth.c:162
 #, c-format
@@ -186,7 +196,7 @@ msgstr "„%s“ külalise alussüsteemi tuvastamine ei õnnestu"
 
 #: src/virt-viewer.c:918
 msgid "Cannot get guest state"
-msgstr ""
+msgstr "Külalissüsteemi oleku tuvastamine ei õnnestu"
 
 #: src/remote-viewer-iso-list-dialog.c:401 src/resources/ui/virt-viewer.ui:98
 #: src/resources/ui/virt-viewer.ui:109 src/resources/ui/virt-viewer.ui:252
@@ -196,7 +206,7 @@ msgstr "Vaheta CD-plaati"
 
 #: src/virt-viewer.c:915
 msgid "Checking guest domain status"
-msgstr ""
+msgstr "Kontrollin külalisdomeeni olekut"
 
 #: src/resources/ui/virt-viewer-vm-connection.ui:8
 msgid "Choose a virtual machine"
@@ -204,11 +214,11 @@ msgstr "Vali virtuaalmasin"
 
 #: src/virt-viewer-app.c:1499
 msgid "Connect to SSH failed."
-msgstr ""
+msgstr "SSH-ga ühendamine ei õnnestunud."
 
 #: src/virt-viewer-app.c:1533
 msgid "Connect to channel unsupported."
-msgstr ""
+msgstr "Kanaliga ühendamine pole toetatud."
 
 #: src/virt-viewer.c:137
 msgid "Connect to hypervisor"
@@ -244,6 +254,8 @@ msgid ""
 "Copyright (C) 2007-2012 Daniel P. Berrange\n"
 "Copyright (C) 2007-2020 Red Hat, Inc."
 msgstr ""
+"Autoriõigused (C) 2007-2012 Daniel P. Berrange\n"
+"Autoriõigused (C) 2007-2020 Red Hat, Inc."
 
 #: src/remote-viewer.c:699
 msgid "Couldn't open oVirt session: "
@@ -252,7 +264,7 @@ msgstr "oVirt-i sessiooni avamine ei õnnestunud: "
 #: src/virt-viewer-app.c:900
 #, c-format
 msgid "Creating UNIX socket failed: %s"
-msgstr "UNIX-i sokliga ühendamine ei õnnestu: %s"
+msgstr "UNIX-i sokli loomine ei õnnestu: %s"
 
 #: src/remote-viewer-iso-list-dialog.c:125
 #, c-format
@@ -274,12 +286,12 @@ msgstr "Seadmed"
 
 #: src/virt-viewer.c:133
 msgid "Direct connection with no automatic tunnels"
-msgstr ""
+msgstr "Otseühendus ilma automaatsete tunneliteta"
 
 #: src/virt-viewer-app.c:3173
-#, c-format, fuzzy
+#, c-format
 msgid "Display _%d"
-msgstr "Ekraan %s"
+msgstr "Ekraan _%d"
 
 #: src/virt-viewer-app.c:1598
 msgid "Display can only be attached through libvirt with --attach"
@@ -291,11 +303,11 @@ msgstr "Väljasta silumisteave"
 
 #: src/virt-viewer-app.c:3580
 msgid "Display verbose information"
-msgstr ""
+msgstr "Näita üksikasjalikku teavet"
 
 #: src/virt-viewer-app.c:3562
 msgid "Display version information"
-msgstr ""
+msgstr "Näita versiooniteavet"
 
 #: src/virt-viewer-app.c:705
 msgid "Do not ask me again"
@@ -303,15 +315,15 @@ msgstr "Ära küsi minult enam uuesti"
 
 #: src/virt-viewer-app.c:703
 msgid "Do you want to close the session?"
-msgstr ""
+msgstr "Kas sa soovid selle sessiooni sulgeda?"
 
 #: src/virt-viewer-app.c:3576
 msgid "Enable kiosk mode"
-msgstr ""
+msgstr "Lülita kioskirežiim sisse"
 
 #: src/remote-viewer-iso-list-dialog.c:343
 msgid "Failed to change CD"
-msgstr ""
+msgstr "CD-plaadi vahetamine ei õnnestunud"
 
 #: src/virt-viewer.c:1105
 msgid "Failed to connect: "
@@ -319,65 +331,65 @@ msgstr "Ühendamine ei õnnestunud "
 
 #: src/remote-viewer.c:727
 msgid "Failed to initiate connection"
-msgstr ""
+msgstr "Ühenduse algatamine ei õnnestunud"
 
 #: src/remote-viewer.c:772
 msgid "Failed to read stdin: "
-msgstr ""
+msgstr "Standardsisendi lugemine ei õnnestunud: "
 
 #: src/virt-viewer-file-transfer-dialog.c:123
 msgid "File Transfers"
-msgstr ""
+msgstr "Failiedastused"
 
 #: src/virt-viewer.c:879
 msgid "Finding guest domain"
-msgstr ""
+msgstr "Otsin külalisdomeeni"
 
 #: src/resources/ui/virt-viewer-preferences.ui:47
 msgid "Folder sharing"
-msgstr "Kataloogi jagamine"
+msgstr "Kausta jagamine"
 
 #: src/resources/ui/remote-viewer-connect.ui:54
 msgid "For example, spice://foo.example.org:5900"
-msgstr ""
+msgstr "Näiteks, spice://foo.example.org:5900"
 
 #: src/resources/ui/virt-viewer-shortcuts.ui:38
 #: src/resources/ui/virt-viewer-shortcuts.ui:72
 msgctxt "shortcut window"
 msgid "Fullscreen"
-msgstr "Täisek_raan"
+msgstr "Täisekraan"
 
 #: src/resources/ui/virt-viewer-guest-details.ui:66
 msgid "GUID:"
-msgstr ""
+msgstr "GUID:"
 
 #: src/virt-viewer.c:622
 #, c-format
 msgid "Guest '%s' is not reachable"
-msgstr ""
+msgstr "„%s“ külalissüsteem pole leitav"
 
 #: src/resources/ui/virt-viewer-guest-details.ui:7
 msgid "Guest Details"
-msgstr ""
+msgstr "Külalissüsteemi üksikasjad"
 
 #: src/virt-viewer-app.c:1722
 msgid "Guest domain has shutdown"
-msgstr ""
+msgstr "Külalisdomeen on lülitatud välja"
 
 #: src/resources/ui/virt-viewer-shortcuts.ui:81
 msgctxt "shortcut window"
 msgid "Guest input devices"
-msgstr ""
+msgstr "Külalissüsteemi sisendseadmed"
 
 #: src/remote-viewer.c:789
 #, c-format
 msgid "Invalid file %s: "
-msgstr ""
+msgstr "Vigane fail %s: "
 
 #: src/virt-viewer-app.c:3551
 #, c-format
 msgid "Invalid kiosk-quit argument: %s"
-msgstr ""
+msgstr "Vigane „kiosk-quit“ argument: %s"
 
 #: src/virt-viewer-session-spice.c:749
 msgid "Invalid password"
@@ -432,15 +444,15 @@ msgstr ""
 
 #: src/resources/ui/virt-viewer-auth.ui:93
 msgid "Password:"
-msgstr "Parool:"
+msgstr "Salasõna:"
 
 #: src/virt-viewer-window.c:1115
 msgid "Please add an extension to the file name"
-msgstr ""
+msgstr "Palun lisa failinimele laiend"
 
 #: src/resources/ui/virt-viewer-menus.ui:63
 msgid "Power _down"
-msgstr ""
+msgstr "Lülita _välja"
 
 #: src/resources/ui/virt-viewer-preferences.ui:8
 msgid "Preferences"
@@ -464,11 +476,11 @@ msgstr "Ainult lugemine"
 
 #: src/resources/ui/remote-viewer-connect.ui:79
 msgid "Recent connections"
-msgstr ""
+msgstr "Hiljutised ühendused"
 
 #: src/virt-viewer.c:141
 msgid "Reconnect to domain upon restart"
-msgstr ""
+msgstr "Uuesti käivitamisel ühenda uuesti domeeniga"
 
 #: src/remote-viewer-iso-list-dialog.c:304
 msgid "Refresh"
@@ -477,7 +489,7 @@ msgstr "Värskenda"
 #: src/resources/ui/virt-viewer-shortcuts.ui:92
 msgctxt "shortcut window"
 msgid "Release cursor"
-msgstr ""
+msgstr "Vabasta kursor"
 
 #: src/virt-viewer-app.c:3572
 msgid ""
@@ -510,20 +522,20 @@ msgstr ""
 
 #: data/org.virt-manager.virt-viewer.appdata.xml.in:7
 msgid "Remotely access virtual machines"
-msgstr ""
+msgstr "Kaugligipääs virtuaalmasinatele"
 
 #: src/remote-viewer.c:166 src/virt-viewer.c:205
 #, c-format
 msgid "Run '%s --help' to see a full list of available command line options\n"
-msgstr "Kõigi saadaolevate käsureavalikute nägemiseks käivita '%s --help'.\n"
+msgstr "Kõigi saadaolevate käsureavalikute nägemiseks käivita „%s --help“.\n"
 
 #: src/virt-viewer-window.c:1089
 msgid "Save screenshot"
-msgstr "Kuvatõmmise salvestamine"
+msgstr "Salvesta ekraanitõmmis"
 
 #: src/virt-viewer-window.c:1101
 msgid "Screenshot.png"
-msgstr "Kuvatõmmis.png"
+msgstr "Ekraanitõmmis.png"
 
 #. Create the widgets
 #: src/virt-viewer-session-spice.c:849
@@ -532,15 +544,15 @@ msgstr "Vali edasisuunatavad USB-seadmed"
 
 #: src/virt-viewer.c:145
 msgid "Select the virtual machine only by its ID"
-msgstr ""
+msgstr "Vali virtuaalmasin vaid tema tunnuse (ID) alusel"
 
 #: src/virt-viewer.c:147
 msgid "Select the virtual machine only by its UUID"
-msgstr ""
+msgstr "Vali virtuaalmasin vaid tema tunnuse (UUID) alusel"
 
 #: src/virt-viewer.c:143
 msgid "Select the virtual machine only by its name"
-msgstr ""
+msgstr "Vali virtuaalmasin vaid tema nime alusel"
 
 #: src/resources/ui/remote-viewer-iso-list.ui:96
 msgid "Selected"
@@ -562,37 +574,37 @@ msgstr "Jadaühendus"
 
 #: src/remote-viewer.c:116
 msgid "Set window title"
-msgstr ""
+msgstr "Seadista akna pealkiri"
 
 #: src/remote-viewer.c:118 src/virt-viewer.c:149
 msgid "Share client session"
-msgstr ""
+msgstr "Jaga kliendisessiooni"
 
 #: src/resources/ui/virt-viewer-preferences.ui:96
 msgid "Share clipboard"
-msgstr "_Jaga lõikelauda:"
+msgstr "Jaga lõikelauda"
 
 #: src/resources/ui/virt-viewer-preferences.ui:70
 msgid "Share folder"
-msgstr ""
+msgstr "Jaga kausta"
 
 #: src/virt-viewer-auth.c:152
 msgid "Show / hide password text"
-msgstr ""
+msgstr "Näita salasõna teksti või peida see"
 
 #: src/resources/ui/virt-viewer-shortcuts.ui:58
 msgctxt "shortcut window"
 msgid "Smartcard insert"
-msgstr ""
+msgstr "Nutikaardi sisestus"
 
 #: src/resources/ui/virt-viewer-shortcuts.ui:65
 msgctxt "shortcut window"
 msgid "Smartcard remove"
-msgstr ""
+msgstr "Nutikaardi eemaldamine"
 
 #: src/resources/ui/virt-viewer-preferences.ui:132
 msgid "Spice"
-msgstr ""
+msgstr "Spice"
 
 #: src/resources/ui/virt-viewer.ui:299 src/resources/ui/virt-viewer.ui:310
 msgid "Switch to fullscreen view"
@@ -600,7 +612,7 @@ msgstr "Näita täisekraanivaadet"
 
 #: src/resources/ui/virt-viewer-about.ui:25
 msgid "The Fedora Translation Team"
-msgstr ""
+msgstr "Fedora tõlketiim"
 
 #: src/virt-viewer-file-transfer-dialog.c:151
 #, c-format
@@ -611,22 +623,22 @@ msgstr[1] ""
 
 #: src/virt-viewer-file-transfer-dialog.c:149
 msgid "Transferring 1 file..."
-msgstr ""
+msgstr "Edastamisel on 1 fail…"
 
 #: src/resources/ui/virt-viewer-shortcuts.ui:51
 msgctxt "shortcut window"
 msgid "USB device reset"
-msgstr ""
+msgstr "USB-seadme lähtestamine"
 
 #: src/resources/ui/virt-viewer.ui:75 src/resources/ui/virt-viewer.ui:86
 #: src/resources/ui/virt-viewer.ui:229 src/resources/ui/virt-viewer.ui:240
 msgid "USB device selection"
-msgstr ""
+msgstr "USB-seadme valik"
 
 #: src/virt-viewer-app.c:1876
-#, c-format, fuzzy
+#, c-format
 msgid "USB redirection error: %s"
-msgstr "USB edasisuunamise viga"
+msgstr "USB edasisuunamise viga: %s"
 
 #: src/virt-viewer-app.c:1847
 #, c-format
@@ -641,11 +653,11 @@ msgstr ""
 #: src/virt-viewer.c:1038
 #, c-format
 msgid "Unable to connect to libvirt with URI: %s."
-msgstr "Libvirtiga ühendamine ei õnnestu: %s."
+msgstr "Libvirtiga ühendamine URI alusel ei õnnestu: %s."
 
 #: src/virt-viewer-window.c:1243
 msgid "Unable to connect to oVirt"
-msgstr "Libvirtiga ühendamine ei õnnestu: %s."
+msgstr "oVirtiga ühendamine ei õnnestu"
 
 #: src/virt-viewer-app.c:1821
 #, c-format
@@ -655,7 +667,7 @@ msgstr ""
 #: src/remote-viewer.c:818
 #, c-format
 msgid "Unable to connect: %s"
-msgstr ""
+msgstr "Ühendamine ei õnnestu: %s"
 
 #: src/virt-viewer-window.c:1066
 #, c-format
@@ -665,12 +677,12 @@ msgstr ""
 #: src/virt-viewer-window.c:1155
 msgctxt "Unknown UUID"
 msgid "Unknown"
-msgstr ""
+msgstr "Pole teada"
 
 #: src/virt-viewer-window.c:1153
 msgctxt "Unknown name"
 msgid "Unknown"
-msgstr ""
+msgstr "Pole teada"
 
 #: src/remote-viewer-iso-list-dialog.c:322
 #: src/virt-viewer-file-transfer-dialog.c:196
@@ -680,12 +692,12 @@ msgstr ""
 #: src/virt-viewer-session-vnc.c:237
 #, c-format
 msgid "Unsupported authentication type %u"
-msgstr ""
+msgstr "Autentimise tüüp pole toetatud: %u"
 
 #: src/virt-viewer-app.c:1415
 #, c-format
 msgid "Unsupported graphic type '%s'"
-msgstr ""
+msgstr "Graafika tüüp pole toetatud: %s"
 
 #: src/resources/ui/virt-viewer-auth.ui:105
 msgid "Username:"
@@ -698,7 +710,7 @@ msgstr ""
 #: src/resources/ui/virt-viewer-shortcuts.ui:13
 msgctxt "shortcut window"
 msgid "Viewer"
-msgstr ""
+msgstr "Vaataja"
 
 #: src/virt-viewer-main.c:38
 msgid "Virt Viewer"
@@ -715,11 +727,11 @@ msgstr ""
 
 #: src/virt-viewer.c:156
 msgid "Virtual machine graphical console"
-msgstr ""
+msgstr "Virtuaalmasina graafiline konsool"
 
 #: src/virt-viewer.c:139
 msgid "Wait for domain to start"
-msgstr ""
+msgstr "Oota, kuni domeen käivitub"
 
 #: src/virt-viewer-app.c:1292
 #, c-format
@@ -753,7 +765,7 @@ msgstr "_Vähenda"
 #: src/resources/ui/virt-viewer-shortcuts.ui:17
 msgctxt "shortcut window"
 msgid "Zoom in"
-msgstr ""
+msgstr "Suurenda"
 
 #: src/virt-viewer-app.c:2533
 #, c-format
@@ -767,7 +779,7 @@ msgstr ""
 #: src/resources/ui/virt-viewer-shortcuts.ui:24
 msgctxt "shortcut window"
 msgid "Zoom out"
-msgstr ""
+msgstr "Vähenda"
 
 #: src/resources/ui/virt-viewer-shortcuts.ui:31
 msgctxt "shortcut window"
@@ -776,7 +788,7 @@ msgstr ""
 
 #: src/virt-viewer.c:1039
 msgid "[none]"
-msgstr "puudub"
+msgstr "[puudub]"
 
 #: src/resources/ui/virt-viewer-menus.ui:34
 msgid "_About"
@@ -805,11 +817,11 @@ msgstr ""
 
 #: src/resources/ui/virt-viewer-menus.ui:38
 msgid "_Keyboard shortcuts"
-msgstr "Klahvistiku kiirklahvid"
+msgstr "_Klahvistiku kiirklahvid"
 
 #: src/resources/ui/virt-viewer-menus.ui:24
 msgid "_Normal Size"
-msgstr "_Normaalsuurus"
+msgstr "_Tavasuurus"
 
 #: src/resources/ui/virt-viewer-auth.ui:43
 msgid "_OK"
@@ -821,7 +833,7 @@ msgstr "_Peata"
 
 #: src/resources/ui/virt-viewer-menus.ui:10
 msgid "_Preferences…"
-msgstr "_Eelistused"
+msgstr "_Eelistused…"
 
 #: src/resources/ui/virt-viewer-menus.ui:59
 msgid "_Reset"
@@ -833,7 +845,7 @@ msgstr "_Salvesta"
 
 #: src/resources/ui/virt-viewer-menus.ui:6
 msgid "_Screenshot"
-msgstr "Ekraanitõmmis:"
+msgstr "Ekraanitõmmi_s"
 
 #: src/remote-viewer.c:437
 msgid "failed to parse oVirt URI"
