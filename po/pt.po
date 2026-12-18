@@ -5,22 +5,22 @@
 # Translators:
 # Pedro Marques Daniel <danielthpro@gmail.com>, 2013
 # Rodrigo de Araujo Sousa Fonseca <rodrigodearaujo@fedoraproject.org>, 2017
+# Américo Monteiro <a_monteiro@gmx.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: virt-viewer 9.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-02-13 15:19+0100\n"
-"PO-Revision-Date: 2017-01-29 10:04+0000\n"
-"Last-Translator: Rodrigo de Araujo Sousa Fonseca "
-"<rodrigodearaujo@fedoraproject.org>\n"
-"Language-Team: Portuguese (http://www.transifex.com/projects/p/virt-viewer/"
-"language/pt/)\n"
+"PO-Revision-Date: 2026-06-23 19:04+0000\n"
+"Last-Translator: Américo Monteiro <a_monteiro@gmx.com>\n"
+"Language-Team: Portuguese <https://translate.fedoraproject.org/projects/virt-"
+"viewer/virt-viewer/pt/>\n"
 "Language: pt\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Zanata 4.6.2\n"
+"X-Generator: Weblate 2026.6.1\n"
 
 #, c-format
 msgid ""
@@ -28,6 +28,9 @@ msgid ""
 "Error: can't handle multiple URIs\n"
 "\n"
 msgstr ""
+"\n"
+"Erro: incapaz de lidar com vários URIs\n"
+"\n"
 
 #, c-format
 msgid ""
@@ -35,6 +38,9 @@ msgid ""
 "No ID|UUID|DOMAIN-NAME was specified for '%s'\n"
 "\n"
 msgstr ""
+"\n"
+"Nenhum ID|UUID|NOME-DOMÍNIO foi especificado para '%s'\n"
+"\n"
 
 #, c-format
 msgid ""
@@ -42,6 +48,9 @@ msgid ""
 "Usage: %s [OPTIONS] [ID|UUID|DOMAIN-NAME]\n"
 "\n"
 msgstr ""
+"\n"
+"Utilização: %s [OPÇÕES] [ID|UUID|NOME-DOMÍNIO]\n"
+"\n"
 
 #. translators:
 #. * This is "<ungrab accelerator> <subtitle> - <appname>"
@@ -49,7 +58,7 @@ msgstr ""
 #.
 #, c-format
 msgid "%s %s - %s"
-msgstr ""
+msgstr "%s %s - %s"
 
 #. translators:
 #. * This is "<ungrab accelerator> - <appname>"
@@ -61,53 +70,57 @@ msgstr ""
 #.
 #, c-format
 msgid "%s - %s"
-msgstr ""
+msgstr "%s - %s"
 
 #, c-format
 msgid "%s version %s"
-msgstr ""
+msgstr "%s versão %s"
 
 #, c-format
 msgid "(Press %s to release pointer)"
-msgstr ""
+msgstr "(Pressione %s para libertar o ponteiro)"
 
 msgid "<b>Loading...</b>"
-msgstr ""
+msgstr "<b>A carregar...</b>"
 
 msgid "<never|always>"
-msgstr ""
+msgstr "<never|always>"
 
 msgid "<never|on-disconnect>"
-msgstr ""
+msgstr "<nunca|ao-desligar>"
 
 msgid "A remote desktop client built with GTK-VNC, SPICE-GTK and libvirt"
 msgstr ""
+"Um cliente de ambiente de trabalho remoto compilado com GTK-VNC, SPICE-GTK e "
+"libvirt"
 
 msgid "About Virt-Viewer"
-msgstr ""
+msgstr "Acerca do Virt-Viewer"
 
 msgid "Access remote desktops"
-msgstr ""
+msgstr "Acesso a ambientes de trabalho remotos"
 
 #, c-format
 msgid "Address is too long for UNIX socket_path: %s"
-msgstr ""
+msgstr "Endereço é demasiado longo para socket_caminho de UNIX: %s"
 
 #, c-format
 msgid "At least %s version %s is required to setup this connection"
-msgstr ""
+msgstr "Pelo menos %s versão %s é requerida para configurar esta ligação"
 
 #, c-format
 msgid ""
 "At least %s version %s is required to setup this connection, see %s for "
 "details"
 msgstr ""
+"Pelo menos %s versão %s é requerida para configurar esta ligação, veja %s "
+"para detalhes"
 
 msgid "Attach to the local display using libvirt"
-msgstr ""
+msgstr "Anexa ao mostrador local usando libvirt"
 
 msgid "Authentication failed."
-msgstr ""
+msgstr "A autenticação falhou."
 
 #, c-format
 msgid ""
@@ -116,267 +129,277 @@ msgid ""
 "<b>%s</b>\n"
 "\n"
 msgstr ""
+"Autenticação é necessária para a ligação %s a:\n"
+"\n"
+"<b>%s</b>\n"
+"\n"
 
 #, c-format
 msgid "Authentication is required for the %s connection:\n"
-msgstr ""
+msgstr "Autenticação é necessária para a ligação %s:\n"
 
 msgid "Authentication required"
-msgstr ""
+msgstr "É necessário autenticação"
 
 msgid "Authentication was cancelled"
-msgstr ""
+msgstr "Autenticação foi cancelada"
 
 msgid "Automatically resize remote framebuffer"
-msgstr ""
+msgstr "Redimensionar automaticamente o framebuffer remoto"
 
 msgid "Available virtual machines"
-msgstr ""
+msgstr "Máquinas virtuais disponíveis"
 
 msgid "C_onnect"
-msgstr ""
+msgstr "Li_gar"
 
 #, c-format
 msgid "Can't connect to channel: %s"
-msgstr ""
+msgstr "Incapaz de ligar ao canal: %s"
 
 msgid "Cannot determine the connection type from URI"
-msgstr ""
+msgstr "Incapaz de determinar o tipo de ligação a partir de URI"
 
 #, c-format
 msgid "Cannot determine the graphic type for the guest %s"
-msgstr ""
+msgstr "Incapaz de determinar o tipo de gráficos para o convidado %s"
 
 #, c-format
 msgid "Cannot determine the host for the guest %s"
-msgstr ""
+msgstr "Incapaz de determinar a máquina para o convidado %s"
 
 msgid "Cannot get guest state"
-msgstr ""
+msgstr "Incapaz de obter o estado do convidado"
 
 msgid "Change CD"
-msgstr ""
+msgstr "Trocar de CD"
 
 msgid "Checking guest domain status"
-msgstr ""
+msgstr "A verificar o estado de domínio convidado"
 
 msgid "Choose a virtual machine"
-msgstr ""
+msgstr "Escolha uma máquina virtual"
 
 msgid "Connect to SSH failed."
-msgstr ""
+msgstr "Ligação a SSH falhou."
 
 msgid "Connect to channel unsupported."
-msgstr ""
+msgstr "Ligação a canal não suportada."
 
 msgid "Connect to hypervisor"
-msgstr ""
+msgstr "Ligar ao hipervisor"
 
 msgid "Connected to graphic server"
-msgstr ""
+msgstr "Ligado a servidor gráfico"
 
 #, c-format
 msgid "Connecting to UNIX socket failed: %s"
-msgstr ""
+msgstr "Ligação a socket UNIX falhou: %s"
 
 msgid "Connecting to graphic server"
-msgstr ""
+msgstr "A ligar a servidor gráfico"
 
 msgid "Connection _Address"
-msgstr ""
+msgstr "Endereço de Lig_ação"
 
 msgid "Connection details"
-msgstr ""
+msgstr "Detalhes da ligação"
 
 msgid "Console support is compiled out!"
-msgstr ""
+msgstr "Suporte a consola não foi compilado!"
 
 msgid ""
 "Copyright (C) 2007-2012 Daniel P. Berrange\n"
 "Copyright (C) 2007-2020 Red Hat, Inc."
 msgstr ""
+"Copyright (C) 2007-2012 Daniel P. Berrange\n"
+"Copyright (C) 2007-2020 Red Hat, Inc."
 
 msgid "Couldn't open oVirt session: "
-msgstr ""
+msgstr "Incapaz de abrir sessão oVirt "
 
 #, c-format
 msgid "Creating UNIX socket failed: %s"
-msgstr ""
+msgstr "Criação de socket UNIX falhou: %s"
 
 #, c-format
 msgid "Current: %s"
-msgstr ""
+msgstr "Atual: %s"
 
 msgid "Cursor display mode: 'local' or 'auto'"
-msgstr ""
+msgstr "Modo de mostrador de cursor: 'local' ou 'auto'"
 
 msgid "Customise hotkeys"
-msgstr ""
+msgstr "Personalizar teclas de atalho"
 
 msgctxt "shortcut window"
 msgid "Devices"
-msgstr ""
+msgstr "Dispositivos"
 
 msgid "Direct connection with no automatic tunnels"
-msgstr ""
+msgstr "Ligação direta sem túneis automáticos"
 
 #, c-format
 msgid "Display _%d"
-msgstr ""
+msgstr "Ecrã _%d"
 
 msgid "Display can only be attached through libvirt with --attach"
-msgstr ""
+msgstr "Mostrador só pode ser anexado através de libvirt com --attach"
 
 msgid "Display debugging information"
-msgstr ""
+msgstr "Mostra informação de depuração"
 
 msgid "Display verbose information"
-msgstr ""
+msgstr "Mostra informação detalhada"
 
 msgid "Display version information"
-msgstr ""
+msgstr "Mostra informação de versão"
 
 msgid "Do not ask me again"
-msgstr ""
+msgstr "Não me pergunte de novo"
 
 msgid "Do you want to close the session?"
-msgstr ""
+msgstr "Deseja fechar a sessão?"
 
 msgid "Enable kiosk mode"
-msgstr ""
+msgstr "Ativar modo kiosk"
 
 msgid "Failed to change CD"
-msgstr ""
+msgstr "Falhou ao trocar de CD"
 
 msgid "Failed to connect: "
-msgstr ""
+msgstr "Falhou ao ligar: "
 
 msgid "Failed to initiate connection"
-msgstr ""
+msgstr "Falhou ao iniciar ligação"
 
 msgid "Failed to read stdin: "
-msgstr ""
+msgstr "Falhou ao ler o stdin: "
 
 msgid "File Transfers"
-msgstr ""
+msgstr "Transferências de Ficheiros"
 
 msgid "Finding guest domain"
-msgstr ""
+msgstr "A encontrar domínio convidado"
 
 msgid "Folder sharing"
-msgstr ""
+msgstr "Partilha de pastas"
 
 msgid "For example, spice://foo.example.org:5900"
-msgstr ""
+msgstr "Por exemplo, spice://foo.example.org:5900"
 
 msgctxt "shortcut window"
 msgid "Fullscreen"
-msgstr ""
+msgstr "Ecrã completo"
 
 msgid "GUID:"
-msgstr ""
+msgstr "GUID:"
 
 #, c-format
 msgid "Guest '%s' is not reachable"
-msgstr ""
+msgstr "Convidado '%s' não é alcançável"
 
 msgid "Guest Details"
-msgstr ""
+msgstr "Detalhes do Convidado"
 
 msgid "Guest domain has shutdown"
-msgstr ""
+msgstr "O domínio convidado terminou"
 
 msgctxt "shortcut window"
 msgid "Guest input devices"
-msgstr ""
+msgstr "Dispositivos de entrada do convidado"
 
 #, c-format
 msgid "Invalid file %s: "
-msgstr ""
+msgstr "Ficheiro inválido: %s "
 
 #, c-format
 msgid "Invalid kiosk-quit argument: %s"
-msgstr ""
+msgstr "Argumento kiosk-quit inválido: %s"
 
 msgid "Invalid password"
-msgstr ""
+msgstr "Palavra-passe inválida"
 
 msgid "Leave fullscreen"
-msgstr ""
+msgstr "Sair do ecrã completo"
 
 msgid "Loading..."
-msgstr ""
+msgstr "A carregar..."
 
 msgid "Machine"
-msgstr ""
+msgstr "Máquina"
 
 msgid "More actions"
-msgstr ""
+msgstr "Mais ações"
 
 msgid "Name"
-msgstr ""
+msgstr "Nome"
 
 msgid "Name:"
-msgstr ""
+msgstr "Nome:"
 
 msgid "No ISO files in domain"
-msgstr ""
+msgstr "Nenhuns ficheiros ISO no domínio"
 
 msgid "No connection was chosen"
-msgstr ""
+msgstr "Nenhuma ligação foi escolhida"
 
 msgid "No running virtual machine found"
-msgstr ""
+msgstr "Nenhuma máquina virtual em execução foi encontrada"
 
 msgid "No virtual machine was chosen"
-msgstr ""
+msgstr "Nenhuma máquina virtual foi escolhida"
 
 msgid "Open in full screen mode (adjusts guest resolution to fit the client)"
 msgstr ""
+"Abrir em modo de ecrã completo (ajusta a resolução do convidado para "
+"corresponder ao cliente)"
 
 msgid "Password:"
-msgstr ""
+msgstr "Palavra-passe:"
 
 msgid "Please add an extension to the file name"
-msgstr ""
+msgstr "Por favor adicione uma extensão ao nome do ficheiro"
 
 msgid "Power _down"
-msgstr ""
+msgstr "_Desligar"
 
 msgid "Preferences"
-msgstr ""
+msgstr "Preferências"
 
 msgid "QEMU debug console"
-msgstr ""
+msgstr "Consola de depuração do QEMU"
 
 msgid "QEMU human monitor"
-msgstr ""
+msgstr "Monitor humano do QEMU"
 
 msgid "Quit on given condition in kiosk mode"
-msgstr ""
+msgstr "Desistir em condição dada em modo kiosk"
 
 msgid "Read-only"
-msgstr ""
+msgstr "Apenas-leitura"
 
 msgid "Recent connections"
-msgstr ""
+msgstr "Ligações recentes"
 
 msgid "Reconnect to domain upon restart"
-msgstr ""
+msgstr "Re-ligar ao domínio após reiniciar"
 
 msgid "Refresh"
-msgstr ""
+msgstr "Refrescar"
 
 msgctxt "shortcut window"
 msgid "Release cursor"
-msgstr ""
+msgstr "Libertar o cursor"
 
 msgid ""
 "Remap keys format key=keymod+key e.g. F1=SHIFT+CTRL+F1,1=SHIFT+F1,ALT_L=Void"
 msgstr ""
+"Remapear formato de teclas key=keymod+key ex. "
+"F1=SHIFT+CTRL+F1,1=SHIFT+F1,ALT_L=Void"
 
 msgid "Remote Viewer"
-msgstr "Visualizador Remoto "
+msgstr "Visualizador Remoto"
 
 msgid ""
 "Remote Viewer provides a graphical viewer for the guest OS display. At this "
@@ -385,280 +408,289 @@ msgid ""
 "can connect directly to both local and remotely hosted guest OS, optionally "
 "using SSL/TLS encryption."
 msgstr ""
+"Remote Viewer fornece um visualizador gráfico para o mostrador do Sistema "
+"Operativo do convidado. Nesta data suporta os SO convidados que usam os "
+"protocolos VNC ou SPICE. Pode ser suportados mais protocolos no futuro assim "
+"que a demanda de utilizadores o ditar. O visualizador pode ligar diretamente "
+"ambos SO convidados hospedados local ou remotamente, usando opcionalmente "
+"encriptação SSL/TLS."
 
 msgid "Remote viewer client"
-msgstr ""
+msgstr "Cliente de visualizador remoto"
 
 msgid "Remotely access virtual machines"
-msgstr ""
+msgstr "Aceder remotamente a máquinas virtuais"
 
 #, c-format
 msgid "Run '%s --help' to see a full list of available command line options\n"
 msgstr ""
+"Corra '%s --help' para ver a lista completa de opções de linha de comandos "
+"disponíveis\n"
 
 msgid "Save screenshot"
-msgstr ""
+msgstr "Salvar captura de ecrã"
 
 msgid "Screenshot.png"
-msgstr ""
+msgstr "Screenshot.png"
 
 #. Create the widgets
 msgid "Select USB devices for redirection"
-msgstr ""
+msgstr "Selecione dispositivos UBS para re-direcionar"
 
 msgid "Select the virtual machine only by its ID"
-msgstr ""
+msgstr "Seleciona a máquina virtual pelo seu ID"
 
 msgid "Select the virtual machine only by its UUID"
-msgstr ""
+msgstr "Seleciona a máquina virtual apenas pelo seu UUID"
 
 msgid "Select the virtual machine only by its name"
-msgstr ""
+msgstr "Seleciona a máquina virtual apenas pelo seu nome"
 
 msgid "Selected"
-msgstr ""
+msgstr "Selecionado"
 
 msgid "Send key"
-msgstr ""
+msgstr "Enviar chave"
 
 msgctxt "shortcut window"
 msgid "Send secure attention (Ctrl-Alt-Del)"
-msgstr ""
+msgstr "Enviar atenção segura (Ctrl-Alt-Del)"
 
 msgid "Serial"
-msgstr ""
+msgstr "Série"
 
 msgid "Set window title"
-msgstr ""
+msgstr "Definir o título da janela"
 
 msgid "Share client session"
-msgstr ""
+msgstr "Partilhar sessão de cliente"
 
 msgid "Share clipboard"
-msgstr ""
+msgstr "Partilhar área de transferência"
 
 msgid "Share folder"
-msgstr ""
+msgstr "Partilhar pasta"
 
 msgid "Show / hide password text"
-msgstr ""
+msgstr "Mostrar / esconder texto da palavra passe"
 
 msgctxt "shortcut window"
 msgid "Smartcard insert"
-msgstr ""
+msgstr "Inserção de Smartcard"
 
 msgctxt "shortcut window"
 msgid "Smartcard remove"
-msgstr ""
+msgstr "Remoção de Smartcard"
 
 msgid "Spice"
-msgstr ""
+msgstr "Spice"
 
 msgid "Switch to fullscreen view"
-msgstr ""
+msgstr "Comutar para vista de ecrã completo"
 
 msgid "The Fedora Translation Team"
-msgstr ""
+msgstr "A Equipa de Tradução do Fedora"
 
 #, c-format
 msgid "Transferring %u file of %u..."
 msgid_plural "Transferring %u files of %u..."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "A transferir %u ficheiro de %u..."
+msgstr[1] "A transferir %u ficheiros de %u..."
 
 msgid "Transferring 1 file..."
-msgstr ""
+msgstr "A transferir 1 ficheiro..."
 
 msgctxt "shortcut window"
 msgid "USB device reset"
-msgstr ""
+msgstr "Reiniciar dispositivo USB"
 
 msgid "USB device selection"
-msgstr ""
+msgstr "Seleção de dispositivo USB"
 
 #, c-format
 msgid "USB redirection error: %s"
-msgstr ""
+msgstr "Erro de re-direção de USB: %s"
 
 #, c-format
 msgid "Unable to authenticate with remote desktop server at %s: %s\n"
 msgstr ""
+"Incapaz de autenticar com servidor de ambiente de trabalho remoto em %s: %s\n"
 
 #, c-format
 msgid "Unable to authenticate with remote desktop server: %s"
-msgstr ""
+msgstr "Incapaz de autenticar com servidor de ambiente de trabalho remoto: %s"
 
 #, c-format
 msgid "Unable to connect to libvirt with URI: %s."
-msgstr ""
+msgstr "Incapaz de ligar ao libvirt com URI: %s."
 
 msgid "Unable to connect to oVirt"
-msgstr ""
+msgstr "Incapaz de ligar a oVirt"
 
 #, c-format
 msgid "Unable to connect to the graphic server %s"
-msgstr ""
+msgstr "Incapaz de ligar ao servidor gráfico %s"
 
 #, c-format
 msgid "Unable to connect: %s"
-msgstr ""
+msgstr "Incapaz de ligar: %s"
 
 #, c-format
 msgid "Unable to determine image format for file '%s'"
-msgstr ""
+msgstr "Incapaz de determinar formato de imagem para ficheiro '%s'"
 
 msgctxt "Unknown UUID"
 msgid "Unknown"
-msgstr ""
+msgstr "Desconhecido"
 
 msgctxt "Unknown name"
 msgid "Unknown"
-msgstr ""
+msgstr "Desconhecido"
 
 msgid "Unspecified error"
-msgstr ""
+msgstr "Erro não especificado"
 
 #, c-format
 msgid "Unsupported authentication type %u"
-msgstr ""
+msgstr "Tipo de autenticação não suportado %u"
 
 #, c-format
 msgid "Unsupported graphic type '%s'"
-msgstr ""
+msgstr "Tipo de gráficos não suportado '%s'"
 
 msgid "Username:"
-msgstr ""
+msgstr "Nome de utilizador:"
 
 msgid "VNC does not provide GUID"
-msgstr ""
+msgstr "VNC não fornece GUID"
 
 msgctxt "shortcut window"
 msgid "Viewer"
-msgstr ""
+msgstr "Visualizador"
 
 msgid "Virt Viewer"
-msgstr ""
+msgstr "Visualizador Virtual"
 
 msgid "Virt-Viewer connection file"
-msgstr ""
+msgstr "Ficheiro de ligação do Virt-Viewer"
 
 #, c-format
 msgid "Virtual machine %s is not running"
-msgstr ""
+msgstr "Máquina virtual %s não está em execução"
 
 msgid "Virtual machine graphical console"
-msgstr ""
+msgstr "Consola gráfica da máquina virtual"
 
 msgid "Wait for domain to start"
-msgstr ""
+msgstr "Espera que o domínio arranque"
 
 #, c-format
 msgid "Waiting for display %d..."
-msgstr ""
+msgstr "A esperar para mostrar %d..."
 
 msgid "Waiting for guest domain to be created"
-msgstr ""
+msgstr "A esperar pelo domínio convidado ser criado"
 
 msgid "Waiting for guest domain to re-start"
-msgstr ""
+msgstr "A esperar pelo domínio convidado ser re-iniciado"
 
 msgid "Waiting for guest domain to start"
-msgstr ""
+msgstr "A esperar pelo domínio convidado arrancar"
 
 msgid "Waiting for libvirt to start"
-msgstr ""
+msgstr "A esperar por libvirt arrancar"
 
 msgid "Zoom _In"
-msgstr ""
+msgstr "Ma_is Zoom"
 
 msgid "Zoom _Out"
-msgstr ""
+msgstr "Men_os Zoom"
 
 msgctxt "shortcut window"
 msgid "Zoom in"
-msgstr ""
+msgstr "Mais zoom"
 
 #, c-format
 msgid "Zoom level must be within %d-%d\n"
-msgstr ""
+msgstr "O nível de zoom tem de estar entre %d-%d\n"
 
 msgid "Zoom level of window, in percentage"
-msgstr ""
+msgstr "Nível de zoom da janela, em percentagem"
 
 msgctxt "shortcut window"
 msgid "Zoom out"
-msgstr ""
+msgstr "Menos zoom"
 
 msgctxt "shortcut window"
 msgid "Zoom reset"
-msgstr ""
+msgstr "Reiniciar do zoom"
 
 msgid "[none]"
-msgstr ""
+msgstr "[nenhum]"
 
 msgid "_About"
-msgstr ""
+msgstr "_Acerca de"
 
 msgid "_Auto resize"
-msgstr ""
+msgstr "Redimensionar _Automático"
 
 msgid "_Cancel"
-msgstr ""
+msgstr "_Cancelar"
 
 msgid "_Close"
-msgstr ""
+msgstr "_Fechar"
 
 msgid "_Guest details"
-msgstr ""
+msgstr "Detalhes do _Convidado"
 
 msgid "_Keyboard shortcuts"
-msgstr ""
+msgstr "Atalhos de _teclado"
 
 msgid "_Normal Size"
-msgstr ""
+msgstr "Tamanho _Normal"
 
 msgid "_OK"
-msgstr ""
+msgstr "_OK"
 
 msgid "_Pause"
-msgstr ""
+msgstr "_Pausa"
 
 msgid "_Preferences…"
-msgstr ""
+msgstr "_Preferências…"
 
 msgid "_Reset"
-msgstr ""
+msgstr "_Reiniciar"
 
 msgid "_Save"
-msgstr ""
+msgstr "_Salvar"
 
 msgid "_Screenshot"
-msgstr ""
+msgstr "Captura de _ecrã"
 
 msgid "failed to parse oVirt URI"
-msgstr ""
+msgstr "falhou ao analisar o URI do oVirt"
 
 msgid "label"
-msgstr ""
+msgstr "etiqueta"
 
 #, c-format
 msgid "oVirt VM %s has no display"
-msgstr ""
+msgstr "Máquina Virtual oVirt %s não tem mostrador"
 
 #, c-format
 msgid "oVirt VM %s has no host information"
-msgstr ""
+msgstr "Máquina Virtual oVirt %s não tem informação de máquina"
 
 #, c-format
 msgid "oVirt VM %s has unknown display type: %u"
-msgstr ""
+msgstr "Máquina Virtual oVirt %s tem tipo de mostrador desconhecido: %u"
 
 #, c-format
 msgid "oVirt VM %s is not running"
-msgstr ""
+msgstr "Máquina Virtual oVirt %s não está em execução"
 
 msgid "only SSH or UNIX socket connection supported."
-msgstr ""
+msgstr "apenas ligação SSH ou socket UNIX suportadas."
 
 #~ msgid "Ctrl+Alt"
 #~ msgstr "Ctrl+Alt"

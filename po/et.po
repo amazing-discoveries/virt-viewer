@@ -1,0 +1,883 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the virt-viewer package.
+# Priit Jõerüüt <jrtkbfdr@users.noreply.translate.fedoraproject.org>, 2026.
+# Weblate <noreply-mt-weblate@weblate.org>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: virt-viewer\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-02-13 15:19+0100\n"
+"PO-Revision-Date: 2026-10-29 15:18+0000\n"
+"Last-Translator: Priit Jõerüüt "
+"<jrtkbfdr@users.noreply.translate.fedoraproject.org>\n"
+"Language-Team: Estonian <https://translate.fedoraproject.org/projects/virt-"
+"viewer/virt-viewer/et/>\n"
+"Language: et\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.10.1\n"
+
+#: src/remote-viewer.c:150
+#, c-format
+msgid ""
+"\n"
+"Error: can't handle multiple URIs\n"
+"\n"
+msgstr ""
+"\n"
+"Viga: mitme URI käsitlemine pole võimalik\n"
+"\n"
+
+#: src/virt-viewer.c:187
+#, c-format
+msgid ""
+"\n"
+"No ID|UUID|DOMAIN-NAME was specified for '%s'\n"
+"\n"
+msgstr ""
+"\n"
+"„%s“ jaoks polnud määratletud ei ID, UUID ega DOMAIN-NAME\n"
+"\n"
+
+#: src/virt-viewer.c:175
+#, c-format
+msgid ""
+"\n"
+"Usage: %s [OPTIONS] [ID|UUID|DOMAIN-NAME]\n"
+"\n"
+msgstr ""
+"\n"
+"Kasutus: %s [OPTIONS] [ID|UUID|DOMAIN-NAME]\n"
+"\n"
+
+#. translators:
+#. * This is "<ungrab accelerator> <subtitle> - <appname>"
+#. * Such as: "(Press Ctrl+Alt to release pointer) BigCorpTycoon MOTD - Virt Viewer"
+#.
+#: src/virt-viewer-window.c:1332
+#, c-format
+msgid "%s %s - %s"
+msgstr "%s %s - %s"
+
+#. translators:
+#. * This is "<ungrab accelerator> - <appname>"
+#. * Such as: "(Press Ctrl+Alt to release pointer) - Virt Viewer"
+#.
+#. translators:
+#. * This is "<subtitle> - <appname>"
+#. * Such as: "BigCorpTycoon MOTD - Virt Viewer"
+#.
+#: src/virt-viewer-window.c:1341 src/virt-viewer-window.c:1350
+#, c-format
+msgid "%s - %s"
+msgstr "%s - %s"
+
+#: src/virt-viewer-app.c:2590
+#, c-format
+msgid "%s version %s"
+msgstr "%s versioon %s"
+
+#: src/virt-viewer-window.c:1324
+#, c-format
+msgid "(Press %s to release pointer)"
+msgstr "(Osutusseadme vabastamiseks vajuta „%s“)"
+
+#: src/remote-viewer-iso-list-dialog.c:220
+msgid "<b>Loading...</b>"
+msgstr "<b>Laadin...</b>"
+
+#: src/virt-viewer-app.c:3570
+msgid "<never|always>"
+msgstr "<never|always>"
+
+#: src/virt-viewer-app.c:3578
+msgid "<never|on-disconnect>"
+msgstr "<never|on-disconnect>"
+
+#: src/resources/ui/virt-viewer-about.ui:19
+msgid "A remote desktop client built with GTK-VNC, SPICE-GTK and libvirt"
+msgstr "Kaugtöölaua klient, mis toetab GTK-VNC, SPICE-GTK ja libvirt liidestusi"
+
+#: src/resources/ui/virt-viewer-about.ui:8
+msgid "About Virt-Viewer"
+msgstr "Rakenduse teave: Virt-Viewer"
+
+#: data/org.virt-manager.virt-viewer.desktop.in:4
+msgid "Access remote desktops"
+msgstr "Ligipääs kaugtöölaudadele"
+
+#: src/virt-viewer-app.c:890
+#, c-format
+msgid "Address is too long for UNIX socket_path: %s"
+msgstr "Aadress on UNIX-i socket_path'i jaoks liiga pikk: %s"
+
+#: src/virt-viewer-file.c:946
+#, c-format
+msgid "At least %s version %s is required to setup this connection"
+msgstr "Selle ühendamise seadistamiseks on vajalik vähemalt %s version %s"
+
+#: src/virt-viewer-file.c:938
+#, c-format
+msgid ""
+"At least %s version %s is required to setup this connection, see %s for "
+"details"
+msgstr ""
+"Selle ühendamise seadistamiseks on vajalik vähemalt %s version %s, "
+"lisateavet vaata siit - %s"
+
+#: src/virt-viewer.c:135
+msgid "Attach to the local display using libvirt"
+msgstr "Seosta libvirti abil kohalik ekraaniga"
+
+#: src/virt-viewer.c:1046
+msgid "Authentication failed."
+msgstr "Autentimine ei õnnestunud."
+
+#: src/virt-viewer-auth.c:158
+#, c-format
+msgid ""
+"Authentication is required for the %s connection to:\n"
+"\n"
+"<b>%s</b>\n"
+"\n"
+msgstr ""
+"„%s“ ühendus eeldab järgneva toimingu jaoks autentimist:\n"
+"\n"
+"<b>%s</b>\n"
+"\n"
+
+#: src/virt-viewer-auth.c:162
+#, c-format
+msgid "Authentication is required for the %s connection:\n"
+msgstr "„%s“ ühendus eeldab autentimise kasutamist:\n"
+
+#: src/resources/ui/virt-viewer-auth.ui:8
+msgid "Authentication required"
+msgstr "Autentimine on vajalik"
+
+#: src/remote-viewer.c:456 src/virt-viewer.c:1098
+msgid "Authentication was cancelled"
+msgstr "Autentimine on katkestatud"
+
+#: src/virt-viewer-app.c:3570
+msgid "Automatically resize remote framebuffer"
+msgstr ""
+
+#: src/resources/ui/virt-viewer-vm-connection.ui:96
+msgid "Available virtual machines"
+msgstr "Saadaval virtuaalmasinad"
+
+#: src/resources/ui/remote-viewer-connect.ui:135
+#: src/resources/ui/virt-viewer-vm-connection.ui:39
+msgid "C_onnect"
+msgstr "Ü_henda"
+
+#: src/virt-viewer-app.c:1514
+#, c-format
+msgid "Can't connect to channel: %s"
+msgstr "Kanaliga ühendamine ei õnnestu: %s"
+
+#: src/remote-viewer.c:799
+msgid "Cannot determine the connection type from URI"
+msgstr "Ühenduse tüüpi ei õnnestu URI-st tuvastada"
+
+#: src/virt-viewer.c:545
+#, c-format
+msgid "Cannot determine the graphic type for the guest %s"
+msgstr "„%s“ külalise graafikaliidese tüübi tuvastamine ei õnnestu"
+
+#: src/virt-viewer.c:594
+#, c-format
+msgid "Cannot determine the host for the guest %s"
+msgstr "„%s“ külalise alussüsteemi tuvastamine ei õnnestu"
+
+#: src/virt-viewer.c:918
+msgid "Cannot get guest state"
+msgstr "Külalissüsteemi oleku tuvastamine ei õnnestu"
+
+#: src/remote-viewer-iso-list-dialog.c:401 src/resources/ui/virt-viewer.ui:98
+#: src/resources/ui/virt-viewer.ui:109 src/resources/ui/virt-viewer.ui:252
+#: src/resources/ui/virt-viewer.ui:263
+msgid "Change CD"
+msgstr "Vaheta CD-plaati"
+
+#: src/virt-viewer.c:915
+msgid "Checking guest domain status"
+msgstr "Kontrollin külalisdomeeni olekut"
+
+#: src/resources/ui/virt-viewer-vm-connection.ui:8
+msgid "Choose a virtual machine"
+msgstr "Vali virtuaalmasin"
+
+#: src/virt-viewer-app.c:1499
+msgid "Connect to SSH failed."
+msgstr "SSH-ga ühendamine ei õnnestunud."
+
+#: src/virt-viewer-app.c:1533
+msgid "Connect to channel unsupported."
+msgstr "Kanaliga ühendamine pole toetatud."
+
+#: src/virt-viewer.c:137
+msgid "Connect to hypervisor"
+msgstr "Ühenda hüperviisoriga"
+
+#: src/virt-viewer-app.c:1785
+msgid "Connected to graphic server"
+msgstr "Ühendatud graafikaserveriga"
+
+#: src/virt-viewer-app.c:906
+#, c-format
+msgid "Connecting to UNIX socket failed: %s"
+msgstr "UNIX-i sokliga ühendamine ei õnnestu: %s"
+
+#: src/virt-viewer-app.c:1623
+msgid "Connecting to graphic server"
+msgstr "Ühendan graafikaserveriga"
+
+#: src/resources/ui/remote-viewer-connect.ui:24
+msgid "Connection _Address"
+msgstr "Ühenduse _aadress"
+
+#: src/resources/ui/remote-viewer-connect.ui:7
+msgid "Connection details"
+msgstr "Ühenduse üksikasjad"
+
+#: src/virt-viewer-display-vte.c:184
+msgid "Console support is compiled out!"
+msgstr "Konsooli tugi on kompileerimisel jäetud välja!"
+
+#: src/resources/ui/virt-viewer-about.ui:17
+msgid ""
+"Copyright (C) 2007-2012 Daniel P. Berrange\n"
+"Copyright (C) 2007-2020 Red Hat, Inc."
+msgstr ""
+"Autoriõigused (C) 2007-2012 Daniel P. Berrange\n"
+"Autoriõigused (C) 2007-2020 Red Hat, Inc."
+
+#: src/remote-viewer.c:699
+msgid "Couldn't open oVirt session: "
+msgstr "oVirt-i sessiooni avamine ei õnnestunud: "
+
+#: src/virt-viewer-app.c:900
+#, c-format
+msgid "Creating UNIX socket failed: %s"
+msgstr "UNIX-i sokli loomine ei õnnestu: %s"
+
+#: src/remote-viewer-iso-list-dialog.c:125
+#, c-format
+msgid "Current: %s"
+msgstr "Praegune: %s"
+
+#: src/virt-viewer-app.c:3574
+msgid "Cursor display mode: 'local' or 'auto'"
+msgstr ""
+
+#: src/virt-viewer-app.c:3568
+msgid "Customise hotkeys"
+msgstr "Kohenda kiirklahve"
+
+#: src/resources/ui/virt-viewer-shortcuts.ui:47
+msgctxt "shortcut window"
+msgid "Devices"
+msgstr "Seadmed"
+
+#: src/virt-viewer.c:133
+msgid "Direct connection with no automatic tunnels"
+msgstr "Otseühendus ilma automaatsete tunneliteta"
+
+#: src/virt-viewer-app.c:3173
+#, c-format
+msgid "Display _%d"
+msgstr "Ekraan _%d"
+
+#: src/virt-viewer-app.c:1598
+msgid "Display can only be attached through libvirt with --attach"
+msgstr ""
+
+#: src/virt-viewer-app.c:3582
+msgid "Display debugging information"
+msgstr "Väljasta silumisteave"
+
+#: src/virt-viewer-app.c:3580
+msgid "Display verbose information"
+msgstr "Näita üksikasjalikku teavet"
+
+#: src/virt-viewer-app.c:3562
+msgid "Display version information"
+msgstr "Näita versiooniteavet"
+
+#: src/virt-viewer-app.c:705
+msgid "Do not ask me again"
+msgstr "Ära küsi minult enam uuesti"
+
+#: src/virt-viewer-app.c:703
+msgid "Do you want to close the session?"
+msgstr "Kas sa soovid selle sessiooni sulgeda?"
+
+#: src/virt-viewer-app.c:3576
+msgid "Enable kiosk mode"
+msgstr "Lülita kioskirežiim sisse"
+
+#: src/remote-viewer-iso-list-dialog.c:343
+msgid "Failed to change CD"
+msgstr "CD-plaadi vahetamine ei õnnestunud"
+
+#: src/virt-viewer.c:1105
+msgid "Failed to connect: "
+msgstr "Ühendamine ei õnnestunud "
+
+#: src/remote-viewer.c:727
+msgid "Failed to initiate connection"
+msgstr "Ühenduse algatamine ei õnnestunud"
+
+#: src/remote-viewer.c:772
+msgid "Failed to read stdin: "
+msgstr "Standardsisendi lugemine ei õnnestunud: "
+
+#: src/virt-viewer-file-transfer-dialog.c:123
+msgid "File Transfers"
+msgstr "Failiedastused"
+
+#: src/virt-viewer.c:879
+msgid "Finding guest domain"
+msgstr "Otsin külalisdomeeni"
+
+#: src/resources/ui/virt-viewer-preferences.ui:47
+msgid "Folder sharing"
+msgstr "Kausta jagamine"
+
+#: src/resources/ui/remote-viewer-connect.ui:54
+msgid "For example, spice://foo.example.org:5900"
+msgstr "Näiteks, spice://foo.example.org:5900"
+
+#: src/resources/ui/virt-viewer-shortcuts.ui:38
+#: src/resources/ui/virt-viewer-shortcuts.ui:72
+msgctxt "shortcut window"
+msgid "Fullscreen"
+msgstr "Täisekraan"
+
+#: src/resources/ui/virt-viewer-guest-details.ui:66
+msgid "GUID:"
+msgstr "GUID:"
+
+#: src/virt-viewer.c:622
+#, c-format
+msgid "Guest '%s' is not reachable"
+msgstr "„%s“ külalissüsteem pole leitav"
+
+#: src/resources/ui/virt-viewer-guest-details.ui:7
+msgid "Guest Details"
+msgstr "Külalissüsteemi üksikasjad"
+
+#: src/virt-viewer-app.c:1722
+msgid "Guest domain has shutdown"
+msgstr "Külalisdomeen on lülitatud välja"
+
+#: src/resources/ui/virt-viewer-shortcuts.ui:81
+msgctxt "shortcut window"
+msgid "Guest input devices"
+msgstr "Külalissüsteemi sisendseadmed"
+
+#: src/remote-viewer.c:789
+#, c-format
+msgid "Invalid file %s: "
+msgstr "Vigane fail %s: "
+
+#: src/virt-viewer-app.c:3551
+#, c-format
+msgid "Invalid kiosk-quit argument: %s"
+msgstr "Vigane „kiosk-quit“ argument: %s"
+
+#: src/virt-viewer-session-spice.c:749
+msgid "Invalid password"
+msgstr "Vale salasõna"
+
+#: src/resources/ui/virt-viewer.ui:146 src/resources/ui/virt-viewer.ui:157
+msgid "Leave fullscreen"
+msgstr "Välju täisekraanvaatest"
+
+#: src/resources/ui/remote-viewer-iso-list.ui:30
+msgid "Loading..."
+msgstr "Laadin..."
+
+#: src/resources/ui/virt-viewer.ui:122 src/resources/ui/virt-viewer.ui:133
+#: src/resources/ui/virt-viewer.ui:276 src/resources/ui/virt-viewer.ui:286
+msgid "Machine"
+msgstr "Masin"
+
+#: src/resources/ui/virt-viewer.ui:27 src/resources/ui/virt-viewer.ui:38
+#: src/resources/ui/virt-viewer.ui:183 src/resources/ui/virt-viewer.ui:193
+msgid "More actions"
+msgstr "Täiendavad tegevused"
+
+#: src/resources/ui/remote-viewer-iso-list.ui:109
+#: src/resources/ui/virt-viewer-vm-connection.ui:74
+msgid "Name"
+msgstr "Nimi"
+
+#: src/resources/ui/virt-viewer-guest-details.ui:54
+msgid "Name:"
+msgstr "Nimi:"
+
+#: src/remote-viewer-iso-list-dialog.c:170
+msgid "No ISO files in domain"
+msgstr "Domeenis pole ühtegi ISO-faili"
+
+#: src/remote-viewer.c:755
+msgid "No connection was chosen"
+msgstr "Ühtegi ühendust pole valitud"
+
+#: src/virt-viewer-vm-connection.c:64
+msgid "No running virtual machine found"
+msgstr "Ühtegi töötavat virtuaalmasinat ei leidu"
+
+#: src/virt-viewer-vm-connection.c:97
+msgid "No virtual machine was chosen"
+msgstr "Ühtegi virtuaalmasinat pole valitud"
+
+#: src/virt-viewer-app.c:3566
+msgid "Open in full screen mode (adjusts guest resolution to fit the client)"
+msgstr ""
+
+#: src/resources/ui/virt-viewer-auth.ui:93
+msgid "Password:"
+msgstr "Salasõna:"
+
+#: src/virt-viewer-window.c:1115
+msgid "Please add an extension to the file name"
+msgstr "Palun lisa failinimele laiend"
+
+#: src/resources/ui/virt-viewer-menus.ui:63
+msgid "Power _down"
+msgstr "Lülita _välja"
+
+#: src/resources/ui/virt-viewer-preferences.ui:8
+msgid "Preferences"
+msgstr "Eelistused"
+
+#: src/virt-viewer-session-spice.c:1043
+msgid "QEMU debug console"
+msgstr ""
+
+#: src/virt-viewer-session-spice.c:1041
+msgid "QEMU human monitor"
+msgstr ""
+
+#: src/virt-viewer-app.c:3578
+msgid "Quit on given condition in kiosk mode"
+msgstr ""
+
+#: src/resources/ui/virt-viewer-preferences.ui:82
+msgid "Read-only"
+msgstr "Ainult lugemine"
+
+#: src/resources/ui/remote-viewer-connect.ui:79
+msgid "Recent connections"
+msgstr "Hiljutised ühendused"
+
+#: src/virt-viewer.c:141
+msgid "Reconnect to domain upon restart"
+msgstr "Uuesti käivitamisel ühenda uuesti domeeniga"
+
+#: src/remote-viewer-iso-list-dialog.c:304
+msgid "Refresh"
+msgstr "Värskenda"
+
+#: src/resources/ui/virt-viewer-shortcuts.ui:92
+msgctxt "shortcut window"
+msgid "Release cursor"
+msgstr "Vabasta kursor"
+
+#: src/virt-viewer-app.c:3572
+msgid ""
+"Remap keys format key=keymod+key e.g. F1=SHIFT+CTRL+F1,1=SHIFT+F1,ALT_L=Void"
+msgstr ""
+
+#: data/org.virt-manager.virt-viewer.appdata.xml.in:6
+#: data/org.virt-manager.virt-viewer.desktop.in:3 src/remote-viewer-main.c:39
+msgid "Remote Viewer"
+msgstr ""
+
+#: data/org.virt-manager.virt-viewer.appdata.xml.in:9
+msgid ""
+"Remote Viewer provides a graphical viewer for the guest OS display. At this "
+"time it supports guest OS using the VNC or SPICE protocols. Further "
+"protocols may be supported in the future as user demand dictates. The viewer "
+"can connect directly to both local and remotely hosted guest OS, optionally "
+"using SSL/TLS encryption."
+msgstr ""
+"Remote Viewer pakub graafilist vaatamisrakendust külalisoperatsioonisüsteemi "
+"kuvamiseks. Praegu toetab see VNC- või SPICE-protokolle kasutavaid "
+"külalisoperatsioonisüsteeme. Tulevikus võidakse kasutajate nõudluse järgi "
+"toetada ka teisi protokolle. Vaatamisrakendus saab ühenduda otse nii "
+"kohaliku kui ka kaugserveris asuva külalisoperatsioonisüsteemiga, kasutades "
+"soovi korral SSL/TLS-krüptimist."
+
+#: src/remote-viewer.c:125
+msgid "Remote viewer client"
+msgstr ""
+
+#: data/org.virt-manager.virt-viewer.appdata.xml.in:7
+msgid "Remotely access virtual machines"
+msgstr "Kaugligipääs virtuaalmasinatele"
+
+#: src/remote-viewer.c:166 src/virt-viewer.c:205
+#, c-format
+msgid "Run '%s --help' to see a full list of available command line options\n"
+msgstr "Kõigi saadaolevate käsureavalikute nägemiseks käivita „%s --help“.\n"
+
+#: src/virt-viewer-window.c:1089
+msgid "Save screenshot"
+msgstr "Salvesta ekraanitõmmis"
+
+#: src/virt-viewer-window.c:1101
+msgid "Screenshot.png"
+msgstr "Ekraanitõmmis.png"
+
+#. Create the widgets
+#: src/virt-viewer-session-spice.c:849
+msgid "Select USB devices for redirection"
+msgstr "Vali edasisuunatavad USB-seadmed"
+
+#: src/virt-viewer.c:145
+msgid "Select the virtual machine only by its ID"
+msgstr "Vali virtuaalmasin vaid tema tunnuse (ID) alusel"
+
+#: src/virt-viewer.c:147
+msgid "Select the virtual machine only by its UUID"
+msgstr "Vali virtuaalmasin vaid tema tunnuse (UUID) alusel"
+
+#: src/virt-viewer.c:143
+msgid "Select the virtual machine only by its name"
+msgstr "Vali virtuaalmasin vaid tema nime alusel"
+
+#: src/resources/ui/remote-viewer-iso-list.ui:96
+msgid "Selected"
+msgstr "Valitud"
+
+#: src/resources/ui/virt-viewer.ui:51 src/resources/ui/virt-viewer.ui:62
+#: src/resources/ui/virt-viewer.ui:206 src/resources/ui/virt-viewer.ui:216
+msgid "Send key"
+msgstr "Saada võti"
+
+#: src/resources/ui/virt-viewer-shortcuts.ui:85
+msgctxt "shortcut window"
+msgid "Send secure attention (Ctrl-Alt-Del)"
+msgstr ""
+
+#: src/virt-viewer-session-spice.c:1039
+msgid "Serial"
+msgstr "Jadaühendus"
+
+#: src/remote-viewer.c:116
+msgid "Set window title"
+msgstr "Seadista akna pealkiri"
+
+#: src/remote-viewer.c:118 src/virt-viewer.c:149
+msgid "Share client session"
+msgstr "Jaga kliendisessiooni"
+
+#: src/resources/ui/virt-viewer-preferences.ui:96
+msgid "Share clipboard"
+msgstr "Jaga lõikelauda"
+
+#: src/resources/ui/virt-viewer-preferences.ui:70
+msgid "Share folder"
+msgstr "Jaga kausta"
+
+#: src/virt-viewer-auth.c:152
+msgid "Show / hide password text"
+msgstr "Näita salasõna teksti või peida see"
+
+#: src/resources/ui/virt-viewer-shortcuts.ui:58
+msgctxt "shortcut window"
+msgid "Smartcard insert"
+msgstr "Nutikaardi sisestus"
+
+#: src/resources/ui/virt-viewer-shortcuts.ui:65
+msgctxt "shortcut window"
+msgid "Smartcard remove"
+msgstr "Nutikaardi eemaldamine"
+
+#: src/resources/ui/virt-viewer-preferences.ui:132
+msgid "Spice"
+msgstr "Spice"
+
+#: src/resources/ui/virt-viewer.ui:299 src/resources/ui/virt-viewer.ui:310
+msgid "Switch to fullscreen view"
+msgstr "Näita täisekraanivaadet"
+
+#: src/resources/ui/virt-viewer-about.ui:25
+msgid "The Fedora Translation Team"
+msgstr "Fedora tõlketiim"
+
+#: src/virt-viewer-file-transfer-dialog.c:151
+#, c-format
+msgid "Transferring %u file of %u..."
+msgid_plural "Transferring %u files of %u..."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/virt-viewer-file-transfer-dialog.c:149
+msgid "Transferring 1 file..."
+msgstr "Edastamisel on 1 fail…"
+
+#: src/resources/ui/virt-viewer-shortcuts.ui:51
+msgctxt "shortcut window"
+msgid "USB device reset"
+msgstr "USB-seadme lähtestamine"
+
+#: src/resources/ui/virt-viewer.ui:75 src/resources/ui/virt-viewer.ui:86
+#: src/resources/ui/virt-viewer.ui:229 src/resources/ui/virt-viewer.ui:240
+msgid "USB device selection"
+msgstr "USB-seadme valik"
+
+#: src/virt-viewer-app.c:1876
+#, c-format
+msgid "USB redirection error: %s"
+msgstr "USB edasisuunamise viga: %s"
+
+#: src/virt-viewer-app.c:1847
+#, c-format
+msgid "Unable to authenticate with remote desktop server at %s: %s\n"
+msgstr ""
+
+#: src/virt-viewer-app.c:1865
+#, c-format
+msgid "Unable to authenticate with remote desktop server: %s"
+msgstr ""
+
+#: src/virt-viewer.c:1038
+#, c-format
+msgid "Unable to connect to libvirt with URI: %s."
+msgstr "Libvirtiga ühendamine URI alusel ei õnnestu: %s."
+
+#: src/virt-viewer-window.c:1243
+msgid "Unable to connect to oVirt"
+msgstr "oVirtiga ühendamine ei õnnestu"
+
+#: src/virt-viewer-app.c:1821
+#, c-format
+msgid "Unable to connect to the graphic server %s"
+msgstr ""
+
+#: src/remote-viewer.c:818
+#, c-format
+msgid "Unable to connect: %s"
+msgstr "Ühendamine ei õnnestu: %s"
+
+#: src/virt-viewer-window.c:1066
+#, c-format
+msgid "Unable to determine image format for file '%s'"
+msgstr ""
+
+#: src/virt-viewer-window.c:1155
+msgctxt "Unknown UUID"
+msgid "Unknown"
+msgstr "Pole teada"
+
+#: src/virt-viewer-window.c:1153
+msgctxt "Unknown name"
+msgid "Unknown"
+msgstr "Pole teada"
+
+#: src/remote-viewer-iso-list-dialog.c:322
+#: src/virt-viewer-file-transfer-dialog.c:196
+msgid "Unspecified error"
+msgstr ""
+
+#: src/virt-viewer-session-vnc.c:237
+#, c-format
+msgid "Unsupported authentication type %u"
+msgstr "Autentimise tüüp pole toetatud: %u"
+
+#: src/virt-viewer-app.c:1415
+#, c-format
+msgid "Unsupported graphic type '%s'"
+msgstr "Graafika tüüp pole toetatud: %s"
+
+#: src/resources/ui/virt-viewer-auth.ui:105
+msgid "Username:"
+msgstr "Kasutajanimi:"
+
+#: src/virt-viewer-display-vnc.c:139
+msgid "VNC does not provide GUID"
+msgstr ""
+
+#: src/resources/ui/virt-viewer-shortcuts.ui:13
+msgctxt "shortcut window"
+msgid "Viewer"
+msgstr "Vaataja"
+
+#: src/virt-viewer-main.c:38
+msgid "Virt Viewer"
+msgstr ""
+
+#: data/virt-viewer-mime.xml.in:5
+msgid "Virt-Viewer connection file"
+msgstr ""
+
+#: src/virt-viewer.c:851
+#, c-format
+msgid "Virtual machine %s is not running"
+msgstr ""
+
+#: src/virt-viewer.c:156
+msgid "Virtual machine graphical console"
+msgstr "Virtuaalmasina graafiline konsool"
+
+#: src/virt-viewer.c:139
+msgid "Wait for domain to start"
+msgstr "Oota, kuni domeen käivitub"
+
+#: src/virt-viewer-app.c:1292
+#, c-format
+msgid "Waiting for display %d..."
+msgstr ""
+
+#: src/virt-viewer.c:883
+msgid "Waiting for guest domain to be created"
+msgstr ""
+
+#: src/virt-viewer.c:295
+msgid "Waiting for guest domain to re-start"
+msgstr ""
+
+#: src/virt-viewer.c:924
+msgid "Waiting for guest domain to start"
+msgstr ""
+
+#: src/virt-viewer.c:875
+msgid "Waiting for libvirt to start"
+msgstr ""
+
+#: src/resources/ui/virt-viewer-menus.ui:16
+msgid "Zoom _In"
+msgstr "_Suurenda"
+
+#: src/resources/ui/virt-viewer-menus.ui:20
+msgid "Zoom _Out"
+msgstr "_Vähenda"
+
+#: src/resources/ui/virt-viewer-shortcuts.ui:17
+msgctxt "shortcut window"
+msgid "Zoom in"
+msgstr "Suurenda"
+
+#: src/virt-viewer-app.c:2533
+#, c-format
+msgid "Zoom level must be within %d-%d\n"
+msgstr ""
+
+#: src/virt-viewer-app.c:3564
+msgid "Zoom level of window, in percentage"
+msgstr ""
+
+#: src/resources/ui/virt-viewer-shortcuts.ui:24
+msgctxt "shortcut window"
+msgid "Zoom out"
+msgstr "Vähenda"
+
+#: src/resources/ui/virt-viewer-shortcuts.ui:31
+msgctxt "shortcut window"
+msgid "Zoom reset"
+msgstr ""
+
+#: src/virt-viewer.c:1039
+msgid "[none]"
+msgstr "[puudub]"
+
+#: src/resources/ui/virt-viewer-menus.ui:34
+msgid "_About"
+msgstr "R_akenduse teave"
+
+#: src/resources/ui/virt-viewer-menus.ui:28
+msgid "_Auto resize"
+msgstr ""
+
+#: src/resources/ui/remote-viewer-connect.ui:121
+#: src/resources/ui/virt-viewer-auth.ui:28
+#: src/resources/ui/virt-viewer-file-transfer-dialog.ui:26
+#: src/resources/ui/virt-viewer-vm-connection.ui:25
+#: src/virt-viewer-window.c:1092
+msgid "_Cancel"
+msgstr "_Katkesta"
+
+#: src/resources/ui/virt-viewer-guest-details.ui:22
+#: src/virt-viewer-session-spice.c:851
+msgid "_Close"
+msgstr "_Sulge"
+
+#: src/resources/ui/virt-viewer-menus.ui:42
+msgid "_Guest details"
+msgstr ""
+
+#: src/resources/ui/virt-viewer-menus.ui:38
+msgid "_Keyboard shortcuts"
+msgstr "_Klahvistiku kiirklahvid"
+
+#: src/resources/ui/virt-viewer-menus.ui:24
+msgid "_Normal Size"
+msgstr "_Tavasuurus"
+
+#: src/resources/ui/virt-viewer-auth.ui:43
+msgid "_OK"
+msgstr "S_obib"
+
+#: src/resources/ui/virt-viewer-menus.ui:53
+msgid "_Pause"
+msgstr "_Peata"
+
+#: src/resources/ui/virt-viewer-menus.ui:10
+msgid "_Preferences…"
+msgstr "_Eelistused…"
+
+#: src/resources/ui/virt-viewer-menus.ui:59
+msgid "_Reset"
+msgstr "_Lähtesta"
+
+#: src/virt-viewer-window.c:1093
+msgid "_Save"
+msgstr "_Salvesta"
+
+#: src/resources/ui/virt-viewer-menus.ui:6
+msgid "_Screenshot"
+msgstr "Ekraanitõmmi_s"
+
+#: src/remote-viewer.c:437
+msgid "failed to parse oVirt URI"
+msgstr ""
+
+#: src/resources/ui/virt-viewer-auth.ui:70
+#: src/resources/ui/virt-viewer-file-transfer-dialog.ui:55
+#: src/resources/ui/virt-viewer-guest-details.ui:80
+#: src/resources/ui/virt-viewer-guest-details.ui:94
+msgid "label"
+msgstr "silt"
+
+#: src/remote-viewer.c:494
+#, c-format
+msgid "oVirt VM %s has no display"
+msgstr ""
+
+#: src/remote-viewer.c:520
+#, c-format
+msgid "oVirt VM %s has no host information"
+msgstr "Alussüsteemi teave on puudu oVirt „%s“ virtuaalmasina jaoks"
+
+#: src/remote-viewer.c:531
+#, c-format
+msgid "oVirt VM %s has unknown display type: %u"
+msgstr ""
+
+#: src/remote-viewer.c:480
+#, c-format
+msgid "oVirt VM %s is not running"
+msgstr ""
+
+#: src/virt-viewer-app.c:1516
+msgid "only SSH or UNIX socket connection supported."
+msgstr ""

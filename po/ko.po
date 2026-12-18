@@ -7,13 +7,13 @@
 # eukim <eukim@redhat.com>, 2012, 2013
 # Hyunsok Oh <hoh@redhat.com>, 2010
 # simmon <simmon@nplob.com>, 2021.
-# 김인수 <simmon@nplob.com>, 2022, 2023.
+# 김인수 <simmon@nplob.com>, 2022, 2023, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: virt-viewer 9.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-02-13 15:19+0100\n"
-"PO-Revision-Date: 2023-09-28 18:35+0000\n"
+"PO-Revision-Date: 2026-06-27 21:17+0000\n"
 "Last-Translator: 김인수 <simmon@nplob.com>\n"
 "Language-Team: Korean <https://translate.fedoraproject.org/projects/virt-"
 "viewer/virt-viewer/ko/>\n"
@@ -22,7 +22,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 5.0.2\n"
+"X-Generator: Weblate 2026.6.1\n"
 
 #, c-format
 msgid ""
@@ -226,7 +226,7 @@ msgid "Current: %s"
 msgstr "현재: %s"
 
 msgid "Cursor display mode: 'local' or 'auto'"
-msgstr "커서 표시 모드: '로컬' 또는 '자동'"
+msgstr "커서 표시 방식: 'local 또는 'auto'"
 
 msgid "Customise hotkeys"
 msgstr "단축키 사용자 지정"
